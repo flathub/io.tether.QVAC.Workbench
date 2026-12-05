@@ -73,9 +73,9 @@ modules:
     sources:
       - type: archive
         url: 
-          https://static.tether.dev/qv.ac/beta-0.23.0-rc.0.315/flatpak/QV.AC-x64-flatpak.tar.gz
+          https://static.tether.dev/qv.ac/beta-0.23.0-rc.6.331/flatpak/QV.AC-x64-flatpak.tar.gz
         sha512: 
-          901074116eacc7a410c175aacccb440b3e823b83386220c69736f270dcc352c4367b8c2cb5ef01f4ed0990681238ccd78a9d4dbd1d7d7b9cf34545f7841de805
+          5ccee75dc46afa651e81e5ea353ec7433a6b28d64cda6d9cbe53bd8f08546bc42dc78d7367412a18c5011523204978170875393585812727eb854e011eed7648
         strip-components: 0
         x-checker-data:
           type: html
