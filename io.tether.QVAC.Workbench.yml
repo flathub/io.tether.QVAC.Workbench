@@ -68,9 +68,9 @@ modules:
       - cp -a main /app/main
     sources:
       - type: archive
-        url: https://static.tether.dev/qv.ac/0.24.0/QV.AC-x64-flatpak.tar.gz
+        url: https://static.tether.dev/qv.ac/0.24.1/QV.AC-x64-flatpak.tar.gz
         sha512: 
-          3dc68b05d73c8a4a865e22cc24565f13f88d019ed3199ae307989100a4ee28ac72984c5480c60a1b5fcd1cf15727467bad22394929aeea8f7f133f7a2b461e90
+          6c10ba2d8f16ac8c5b1342267d2e3c18b85256196690b9fb7f615e4884379db34e46934f13f4352d6a9a92fdbf2616019844eab5abfef1bca09fd2d17ea9ed84
         strip-components: 0
         x-checker-data:
           type: html
